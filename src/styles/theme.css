@@ -1,0 +1,96 @@
+:root {
+  /* Default Theme: Midnight Ink (Deep Navy Premium Dark Theme) */
+  --bg-primary: #050816;
+  --bg-secondary: #0b1024;
+  --bg-tertiary: #111936;
+
+  --card-bg: rgba(17, 25, 54, 0.72);
+  --card-bg-solid: #10172f;
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-blur: blur(18px);
+
+  --text-primary: #f8fbff;
+  --text-secondary: #b8c4d9;
+  --text-muted: #7f8da8;
+
+  --border-color: rgba(255, 255, 255, 0.10); /* matches --border-soft */
+  --ink-black: #f8fbff;
+
+  --primary: #2563eb; /* matches --accent-blue */
+  --primary-hover: #1d4ed8;
+  --primary-light: rgba(37, 99, 235, 0.15);
+
+  --accent: #3b82f6; /* matches --accent-electric */
+  --accent-purple: #7c3aed;
+  --accent-cyan: #22d3ee;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 18px 45px rgba(0, 0, 0, 0.35); /* matches --shadow-soft */
+  --shadow-xl: 0 24px 60px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 35px rgba(34, 211, 238, 0.18);
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Space Grotesk', 'Outfit', 'Sora', 'Fraunces', system-ui, sans-serif;
+  --font-serif: 'Georgia', Cambria, serif;
+
+  --hero-gradient: radial-gradient(circle at 20% 10%, rgba(37, 99, 235, 0.12), transparent 30%),
+                   radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.1), transparent 35%),
+                   linear-gradient(180deg, #050816 0%, #0b1024 100%);
+  --hero-overlay: radial-gradient(circle at 20% 10%, rgba(37, 99, 235, 0.18), transparent 35%),
+                  radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.15), transparent 40%),
+                  linear-gradient(180deg, rgba(5, 8, 22, 0.82) 0%, rgba(11, 16, 36, 0.92) 100%);
+}
+
+[data-theme="light"] {
+  /* Light Theme */
+  --bg-primary: #F7FAFF;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #EEF5FF;
+  
+  --card-bg: rgba(255, 255, 255, 0.86);
+  --card-bg-solid: #FFFFFF;
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(220, 230, 245, 0.9);
+  
+  --text-primary: #07142E;
+  --text-secondary: #526173;
+  --text-muted: #7A8BA0;
+  
+  --border-color: #DCE6F5;
+  --ink-black: #0B1020;
+  
+  --primary: #2457E6;
+  --primary-hover: #1A45C0;
+  --primary-light: rgba(36, 87, 230, 0.1);
+  
+  --accent: #3B82F6;
+  --accent-purple: #7C3AED;
+  --accent-cyan: #22D3EE;
+  
+  --success: #16A34A;
+  --warning: #D97706;
+  --danger: #DC2626;
+  
+  --shadow-sm: 0 1px 3px rgba(7, 20, 46, 0.04);
+  --shadow-md: 0 4px 16px rgba(7, 20, 46, 0.08);
+  --shadow-lg: 0 10px 35px rgba(7, 20, 46, 0.12);
+  --shadow-xl: 0 24px 60px rgba(7, 20, 46, 0.14);
+  --shadow-glow: 0 0 20px rgba(36, 87, 230, 0.08);
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', 'Space Grotesk', 'Fraunces', system-ui, sans-serif;
+  --font-serif: 'Georgia', Cambria, serif;
+
+  --hero-gradient: radial-gradient(circle at 20% 10%, rgba(36, 87, 230, 0.18), transparent 28%),
+                   radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.16), transparent 32%),
+                   linear-gradient(180deg, #F7FAFF 0%, #FFFFFF 100%);
+  --hero-overlay: radial-gradient(circle at 20% 10%, rgba(36, 87, 230, 0.15), transparent 35%),
+                  radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.12), transparent 40%),
+                  linear-gradient(180deg, rgba(247, 250, 255, 0.88) 0%, rgba(255, 255, 255, 0.95) 100%);
+}
